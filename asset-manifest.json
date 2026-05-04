@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/donation-site/static/css/main.d4167e8d.css",
+    "main.js": "/donation-site/static/js/main.6f53b77b.js",
+    "index.html": "/donation-site/index.html",
+    "main.d4167e8d.css.map": "/donation-site/static/css/main.d4167e8d.css.map",
+    "main.6f53b77b.js.map": "/donation-site/static/js/main.6f53b77b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4167e8d.css",
+    "static/js/main.6f53b77b.js"
+  ]
+}
